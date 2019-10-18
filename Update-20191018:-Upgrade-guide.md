@@ -8,5 +8,5 @@ You are affected if you
 
 ## Upgrade guide
 
-- Rename `prohjctFilter` to `projectConfig`
+- Rename `projectFilter` to `projectConfig`
 - Remove `linkToFailureSound` from global configuration and configure `soundAlerts` inside `projectConfig` accordingly. See https://github.com/timoschwarzer/gitlab-monitor/blob/master/CONFIGURATION.md for more information
